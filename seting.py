@@ -1,0 +1,1 @@
+rosrun aruco_pose genmap.py 0.355 10 10 1 1 0 > ~/catkin_ws/src/clover/aruco_pose/map/map.txt --top-left
